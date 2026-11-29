@@ -1,0 +1,24 @@
+# Environment variables & secrets
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+secrets.json
+
+# n8n local data & backups
+.n8n/
+*.sqlite
+*.db
+
+# Python / Node dependencies (if added later)
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+node_modules/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
